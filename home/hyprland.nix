@@ -18,6 +18,15 @@
       hl.bind("ALT + Space", hl.dsp.exec_cmd("rofi -show drun"))
       hl.bind("ALT + W", hl.dsp.window.close())
 
+      hl.exec_cmd("waybar")
+      hl.exec_cmd("swaybg -i /home/andrew/Pictures/wallpaper.png -m fill")
+
+     hl.monitor({
+  output  = "Virtual-1",
+  mode = "1920x1080@60",
+  position = "0x0",
+  scale = 1,
+})
     '';
   };
 }

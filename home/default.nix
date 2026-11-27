@@ -1,7 +1,7 @@
 { config, pkgs, ... }:
 
 {
-  imports = [ ./hyprland.nix ./shell.nix ];
+  imports = [ ./hyprland.nix ./shell.nix ./desktop.nix ];
 
   home.username = "andrew";
   home.homeDirectory = "/home/andrew";

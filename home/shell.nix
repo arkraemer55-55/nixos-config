@@ -8,6 +8,17 @@
     };
   };
 
+ programs.git = {
+     enable = true;
+     settings = {
+       user = {
+  	 name = "Andrew Kraemer";
+	 email = "your-email@example.com";
+       };
+       credential.helper = "store";
+     };
+   };
+
   programs.starship = {
     enable = true;
     enableFishIntegration = true;

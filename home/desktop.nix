@@ -20,38 +20,6 @@ services.hyprpaper = {
   };
   programs.waybar = {
     enable = true;
-    settings = {
-      mainBar = {
-        layer = "top";
-        position = "top";
-        height = 30;
-        modules-left = [ "hyprland/workspaces" ];
-        modules-center = [ "clock" ];
-        modules-right = [ "cpu" "memory" "network" ];
-      };
-    };
-    style = ''
-      * {
-        font-family: "JetBrainsMono Nerd Font";
-        font-size: 13px;
-      }
-      window#waybar {
-        background: rgba(24, 24, 37, 0.9);
-        color: #cdd6f4;
-        border-bottom: 2px solid #89b4fa;
-      }
-      #workspaces button {
-        padding: 0 8px;
-        color: #cdd6f4;
-      }
-      #workspaces button.active {
-        color: #1e1e2e;
-        background: #89b4fa;
-      }
-      #clock, #cpu, #memory, #network {
-        padding: 0 10px;
-      }
-    '';
   };
 systemd.user.services.waybar = {
     Unit = {

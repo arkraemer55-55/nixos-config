@@ -16,7 +16,18 @@
     python3
     pyright
     ruff
+
+    # Waybar dependencies for Mechabar
+    bluez
+    brightnessctl
+    fzf
+    libnotify
+    networkmanager
+    nerd-fonts.fira-code
 ];
+
+xdg.configFile."waybar".source =
+    config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/nixos-config/waybar";
 
   home.username = "andrew";
   home.homeDirectory = "/home/andrew";

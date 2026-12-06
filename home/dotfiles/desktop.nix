@@ -13,7 +13,7 @@ services.hyprpaper = {
       wallpaper = [
         {
           monitor = "Virtual-1";
-          path = "/home/andrew/Pictures/wallpaper.png";
+          path = "/home/andrew/nixos-config/home/wallpaper/wallpaper.png";
         }
       ];
     };
@@ -43,7 +43,7 @@ systemd.user.services.waybar = {
       PartOf = [ "hyprland-session.target" ];
     };
     Service = {
-      ExecStart = "${pkgs.swaybg}/bin/swaybg -i /home/andrew/Pictures/wallpaper.png -m fill";
+      ExecStart = "${pkgs.swaybg}/bin/swaybg -i /home/andrew/nixos-config/home/wallpaper/wallpaper.png -m fill";
       Restart = "on-failure";
     };
     Install = {

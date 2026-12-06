@@ -1,7 +1,7 @@
 { config, pkgs, ... }:
 
 {
-  imports = [ ./hyprland.nix ./shell.nix ./desktop.nix ./neovim.nix];
+  imports = [ ./dotfiles/hyprland.nix ./dotfiles/shell.nix ./dotfiles/desktop.nix ./dotfiles/neovim.nix];
 
   home.packages = with pkgs; [
     rustc

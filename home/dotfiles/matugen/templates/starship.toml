@@ -1,0 +1,165 @@
+scan_timeout = 2000
+"$schema" = 'https://starship.rs/config-schema.json'
+
+format = """
+[]({{colors.surface_container_highest.default.hex}})\
+$os\
+$username\
+[](bg:{{colors.primary_container.default.hex}} fg:{{colors.surface_container_highest.default.hex}})\
+$directory\
+[](fg:{{colors.primary_container.default.hex}} bg:{{colors.secondary_container.default.hex}})\
+$git_branch\
+$git_status\
+$lua\
+[](fg:{{colors.secondary_container.default.hex}} bg:{{colors.tertiary_container.default.hex}})\
+$python\
+$elixir\
+$elm\
+$golang\
+$gradle\
+$haskell\
+$java\
+$julia\
+$nodejs\
+$bun\
+$nim\
+$rust\
+$scala\
+[](fg:{{colors.tertiary_container.default.hex}} bg:{{colors.primary.default.hex}})\
+$docker_context\
+$sudo\
+[](fg:{{colors.primary.default.hex}} bg:{{colors.secondary.default.hex}})\
+$time\
+[ ](fg:{{colors.secondary.default.hex}})\
+$line_break
+$character
+"""
+
+[username]
+show_always = true
+style_user = "bg:{{colors.surface_container_highest.default.hex}} fg:{{colors.on_surface.default.hex}}"
+style_root = "bg:{{colors.error_container.default.hex}} fg:{{colors.on_error_container.default.hex}}"
+format = '[$user ]($style)'
+disabled = false
+
+[character]
+disabled = false
+success_symbol = "[❯ ](bold {{colors.primary.default.hex}})"
+error_symbol = "[❯ ](bold {{colors.error.default.hex}})"
+
+[os]
+style = "bg:{{colors.surface_container_highest.default.hex}} fg:{{colors.on_surface.default.hex}}"
+disabled = true
+
+[directory]
+style = "bg:{{colors.primary_container.default.hex}} fg:{{colors.on_primary_container.default.hex}}"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[directory.substitutions]
+"Documents" = "󰈙 "
+"Downloads" = " "
+"Music" = " "
+"Pictures" = " "
+
+[git_branch]
+symbol = ""
+style = "bg:{{colors.secondary_container.default.hex}} fg:{{colors.on_secondary_container.default.hex}}"
+format = '[ $symbol $branch ]($style)'
+
+[git_status]
+style = "bg:{{colors.secondary_container.default.hex}} fg:{{colors.on_secondary_container.default.hex}}"
+format = '[$all_status$ahead_behind ]($style)'
+
+[lua]
+symbol = "☾"
+style = "bg:{{colors.secondary_container.default.hex}} fg:{{colors.on_secondary_container.default.hex}}"
+format = '[ $symbol Lua ]($style)'
+
+[python]
+symbol = ''
+style = "bg:{{colors.tertiary_container.default.hex}} fg:{{colors.on_tertiary_container.default.hex}}"
+format = '[ $symbol Python ]($style)'
+pyenv_version_name = true
+
+[cpp]
+symbol = " "
+style = "bg:{{colors.tertiary_container.default.hex}} fg:{{colors.on_tertiary_container.default.hex}}"
+format = '[ $symbol ($version) ]($style)'
+
+[elixir]
+symbol = " "
+style = "bg:{{colors.tertiary_container.default.hex}} fg:{{colors.on_tertiary_container.default.hex}}"
+format = '[ $symbol ($version) ]($style)'
+
+[elm]
+symbol = " "
+style = "bg:{{colors.tertiary_container.default.hex}} fg:{{colors.on_tertiary_container.default.hex}}"
+format = '[ $symbol ($version) ]($style)'
+
+[golang]
+symbol = " "
+style = "bg:{{colors.tertiary_container.default.hex}} fg:{{colors.on_tertiary_container.default.hex}}"
+format = '[ $symbol ($version) ]($style)'
+
+[gradle]
+style = "bg:{{colors.tertiary_container.default.hex}} fg:{{colors.on_tertiary_container.default.hex}}"
+format = '[ $symbol ($version) ]($style)'
+
+[haskell]
+symbol = " "
+style = "bg:{{colors.tertiary_container.default.hex}} fg:{{colors.on_tertiary_container.default.hex}}"
+format = '[ $symbol ($version) ]($style)'
+
+[java]
+symbol = " "
+style = "bg:{{colors.tertiary_container.default.hex}} fg:{{colors.on_tertiary_container.default.hex}}"
+format = '[ $symbol ($version) ]($style)'
+
+[julia]
+symbol = " "
+style = "bg:{{colors.tertiary_container.default.hex}} fg:{{colors.on_tertiary_container.default.hex}}"
+format = '[ $symbol ($version) ]($style)'
+
+[nodejs]
+symbol = ""
+style = "bg:{{colors.tertiary_container.default.hex}} fg:{{colors.on_tertiary_container.default.hex}}"
+format = '[ $symbol ($version) ]($style)'
+
+[bun]
+symbol = ""
+style = "bg:{{colors.tertiary_container.default.hex}} fg:{{colors.on_tertiary_container.default.hex}}"
+format = '[ $symbol ($version) ]($style)'
+
+[nim]
+symbol = "󰆥 "
+style = "bg:{{colors.tertiary_container.default.hex}} fg:{{colors.on_tertiary_container.default.hex}}"
+format = '[ $symbol ($version) ]($style)'
+
+[rust]
+symbol = ""
+style = "bg:{{colors.tertiary_container.default.hex}} fg:{{colors.on_tertiary_container.default.hex}}"
+format = '[ $symbol ($version) ]($style)'
+
+[scala]
+symbol = " "
+style = "bg:{{colors.tertiary_container.default.hex}} fg:{{colors.on_tertiary_container.default.hex}}"
+format = '[ $symbol ($version) ]($style)'
+
+[docker_context]
+symbol = " "
+style = "bg:{{colors.primary.default.hex}} fg:{{colors.on_primary.default.hex}}"
+format = '[ $symbol $context ]($style)'
+
+[sudo]
+style = "bg:{{colors.primary.default.hex}} fg:{{colors.on_primary.default.hex}}"
+symbol = '☢ '
+format = '[$symbol Sudo ]($style)'
+disabled = false
+
+[time]
+disabled = false
+time_format = "%R"
+style = "bg:{{colors.secondary.default.hex}} fg:{{colors.on_secondary.default.hex}}"
+format = '[  $time ]($style)'

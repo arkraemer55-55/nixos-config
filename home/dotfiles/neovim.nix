@@ -23,7 +23,7 @@
 	};
         
 	xdg.configFile."nvim".source = 
-	  config.lib.file.mkOutOfStoreSymlink "/home/andrew/nixos-config/nvim";
+	  config.lib.file.mkOutOfStoreSymlink "/home/andrew/nixos-config/home/modules/nvim";
 
 	xdg.configFile."nvim/init.lua".enable = lib.mkForce false;
 }

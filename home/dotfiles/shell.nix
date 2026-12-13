@@ -4,7 +4,7 @@
   programs.fish = {
     enable = true;
     shellAbbrs = {
-      nrs = "sudo nixos-rebuild switch --flake ~/nixos-config#nixos-lab";
+      nrs = "cd ~/nixos-config && git add . && sudo nixos-rebuild switch --flake ~/nixos-config#nixos-lab";
     };
   };
 

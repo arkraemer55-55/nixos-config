@@ -18,6 +18,7 @@
     rustPlatform.rustLibSrc
     gcc
     tree-sitter
+    jq
 
     python3
     pyright

@@ -13,6 +13,7 @@
       hl.bind("SUPER + B", hl.dsp.exec_cmd("chromium"))
       hl.bind("SUPER + T", hl.dsp.exec_cmd("/home/andrew/nixos-config/home/dotfiles/scripts/wallpaper-picker.sh"))
       hl.bind("SUPER + F", hl.dsp.window.fullscreen())
+      hl.bind("SUPER + ALT + K", hl.dsp.exec_cmd("/home/andrew/nixos-config/home/dotfiles/scripts/rofi-keybinds.sh"))
 
       hl.bind("SUPER + h", hl.dsp.focus({ direction = "left" }))
       hl.bind("SUPER + j", hl.dsp.focus({ direction = "down" }))
